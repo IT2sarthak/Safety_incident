@@ -2,7 +2,7 @@ app_name = "safety_incident"
 app_title = "Safety Incident"
 app_publisher = "Sarthak"
 app_description = "NA"
-app_email = "it2@emobiliy-mic.com"
+app_email = "it2@emobiliy-micindia.com"
 app_license = "mit"
 
 # Apps
